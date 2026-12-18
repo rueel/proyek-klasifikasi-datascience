@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit secrets & local cache
+.streamlit/secrets.toml
+
+# OS / Editor metadata
+.DS_Store
+Thumbs.db
+*.swp
+~$*.docx
+
+# File acuan tata letak eksternal
+referensi/template_laporan_instiki.pdf
