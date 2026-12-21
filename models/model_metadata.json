@@ -1,0 +1,249 @@
+{
+  "dataset": {
+    "name": "IBM Telco Customer Churn (Kaggle: blastchar/telco-customer-churn)",
+    "url": "https://www.kaggle.com/datasets/blastchar/telco-customer-churn",
+    "raw_rows": 7043,
+    "raw_cols": 21,
+    "processed_cols": 25,
+    "train_rows": 5634,
+    "test_rows": 1409,
+    "churn_no_count": 5174,
+    "churn_yes_count": 1869,
+    "churn_rate_pct": 26.54,
+    "hidden_missing_totalcharges": 11
+  },
+  "features": {
+    "numerical": [
+      "tenure",
+      "MonthlyCharges",
+      "TotalCharges",
+      "TotalServices",
+      "AvgMonthlySpend",
+      "ChargeDiffFromAvg"
+    ],
+    "binary": [
+      "SeniorCitizen",
+      "HasProtectionOrSupport",
+      "IsAutoPay"
+    ],
+    "categorical": [
+      "gender",
+      "Partner",
+      "Dependents",
+      "PhoneService",
+      "MultipleLines",
+      "InternetService",
+      "OnlineSecurity",
+      "OnlineBackup",
+      "DeviceProtection",
+      "TechSupport",
+      "StreamingTV",
+      "StreamingMovies",
+      "Contract",
+      "PaperlessBilling",
+      "PaymentMethod"
+    ],
+    "all_input_features": [
+      "gender",
+      "SeniorCitizen",
+      "Partner",
+      "Dependents",
+      "tenure",
+      "PhoneService",
+      "MultipleLines",
+      "InternetService",
+      "OnlineSecurity",
+      "OnlineBackup",
+      "DeviceProtection",
+      "TechSupport",
+      "StreamingTV",
+      "StreamingMovies",
+      "Contract",
+      "PaperlessBilling",
+      "PaymentMethod",
+      "MonthlyCharges",
+      "TotalCharges",
+      "TotalServices",
+      "AvgMonthlySpend",
+      "ChargeDiffFromAvg",
+      "HasProtectionOrSupport",
+      "IsAutoPay"
+    ]
+  },
+  "winner_model": "Gradient Boosting (Tuned)",
+  "best_hyperparameters": {
+    "learning_rate": 0.03,
+    "max_depth": 2,
+    "min_samples_leaf": 20,
+    "n_estimators": 240,
+    "subsample": 0.8
+  },
+  "optimal_f1_threshold": 0.33,
+  "optimal_profit_threshold": 0.2,
+  "metrics_default_050": {
+    "accuracy": 0.8041,
+    "precision": 0.6713,
+    "recall": 0.5134,
+    "f1": 0.5818,
+    "roc_auc": 0.845,
+    "pr_auc": 0.663,
+    "confusion_matrix": {
+      "tn": 941,
+      "fp": 94,
+      "fn": 182,
+      "tp": 192
+    },
+    "estimated_net_benefit_usd": 35620.0
+  },
+  "metrics_optimal_threshold": {
+    "threshold": 0.33,
+    "accuracy": 0.7786,
+    "precision": 0.563,
+    "recall": 0.7406,
+    "f1": 0.6397,
+    "roc_auc": 0.845,
+    "confusion_matrix": {
+      "tn": 820,
+      "fp": 215,
+      "fn": 97,
+      "tp": 277
+    },
+    "estimated_net_benefit_usd": 47420.0
+  },
+  "model_comparison": [
+    {
+      "Model": "K-Nearest Neighbors (KNN)",
+      "CV_ROC_AUC_Mean": 0.8297,
+      "CV_ROC_AUC_Std": 0.009,
+      "CV_F1_Mean": 0.5888,
+      "Test_Accuracy": 0.7786,
+      "Test_Precision": 0.5866,
+      "Test_Recall": 0.5615,
+      "Test_F1": 0.5738,
+      "Test_ROC_AUC": 0.8161,
+      "Test_PR_AUC": 0.5662
+    },
+    {
+      "Model": "Decision Tree",
+      "CV_ROC_AUC_Mean": 0.8261,
+      "CV_ROC_AUC_Std": 0.009,
+      "CV_F1_Mean": 0.5745,
+      "Test_Accuracy": 0.7984,
+      "Test_Precision": 0.6347,
+      "Test_Recall": 0.5668,
+      "Test_F1": 0.5989,
+      "Test_ROC_AUC": 0.8263,
+      "Test_PR_AUC": 0.6228
+    },
+    {
+      "Model": "Logistic Regression",
+      "CV_ROC_AUC_Mean": 0.8457,
+      "CV_ROC_AUC_Std": 0.0135,
+      "CV_F1_Mean": 0.5957,
+      "Test_Accuracy": 0.8077,
+      "Test_Precision": 0.6645,
+      "Test_Recall": 0.5561,
+      "Test_F1": 0.6055,
+      "Test_ROC_AUC": 0.8417,
+      "Test_PR_AUC": 0.6306
+    },
+    {
+      "Model": "Random Forest",
+      "CV_ROC_AUC_Mean": 0.8464,
+      "CV_ROC_AUC_Std": 0.0095,
+      "CV_F1_Mean": 0.5752,
+      "Test_Accuracy": 0.8062,
+      "Test_Precision": 0.6772,
+      "Test_Recall": 0.516,
+      "Test_F1": 0.5857,
+      "Test_ROC_AUC": 0.842,
+      "Test_PR_AUC": 0.6561
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV_ROC_AUC_Mean": 0.8479,
+      "CV_ROC_AUC_Std": 0.0119,
+      "CV_F1_Mean": 0.5869,
+      "Test_Accuracy": 0.7984,
+      "Test_Precision": 0.6585,
+      "Test_Recall": 0.5,
+      "Test_F1": 0.5684,
+      "Test_ROC_AUC": 0.8448,
+      "Test_PR_AUC": 0.6595
+    },
+    {
+      "Model": "Gradient Boosting (Tuned)",
+      "CV_ROC_AUC_Mean": 0.85,
+      "CV_ROC_AUC_Std": 0.0118,
+      "CV_F1_Mean": 0.5839,
+      "Test_Accuracy": 0.8041,
+      "Test_Precision": 0.6713,
+      "Test_Recall": 0.5134,
+      "Test_F1": 0.5818,
+      "Test_ROC_AUC": 0.845,
+      "Test_PR_AUC": 0.663
+    }
+  ],
+  "top_15_features": [
+    {
+      "Feature": "Contract_Month-to-month",
+      "Importance": 0.34075360639357605
+    },
+    {
+      "Feature": "tenure",
+      "Importance": 0.19795318196992978
+    },
+    {
+      "Feature": "InternetService_Fiber optic",
+      "Importance": 0.1291363310752273
+    },
+    {
+      "Feature": "OnlineSecurity_No",
+      "Importance": 0.08051548011166726
+    },
+    {
+      "Feature": "TechSupport_No",
+      "Importance": 0.057870114562459884
+    },
+    {
+      "Feature": "PaymentMethod_Electronic check",
+      "Importance": 0.0512280007707657
+    },
+    {
+      "Feature": "TotalCharges",
+      "Importance": 0.02532609256932082
+    },
+    {
+      "Feature": "MonthlyCharges",
+      "Importance": 0.02199351136776209
+    },
+    {
+      "Feature": "AvgMonthlySpend",
+      "Importance": 0.021654012619876668
+    },
+    {
+      "Feature": "PaperlessBilling_No",
+      "Importance": 0.010980886152033952
+    },
+    {
+      "Feature": "MultipleLines_No",
+      "Importance": 0.00974549059535919
+    },
+    {
+      "Feature": "OnlineBackup_No",
+      "Importance": 0.009294484208191772
+    },
+    {
+      "Feature": "ChargeDiffFromAvg",
+      "Importance": 0.009084577420298886
+    },
+    {
+      "Feature": "Contract_Two year",
+      "Importance": 0.008757625750704691
+    },
+    {
+      "Feature": "PaperlessBilling_Yes",
+      "Importance": 0.007219453405433652
+    }
+  ]
+}
